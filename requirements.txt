@@ -1,0 +1,4 @@
+# Ultimate 2D Speed Racing Game Dependencies
+# Works seamlessly with both pygame-ce and standard pygame
+pygame-ce>=2.5.0
+numpy>=1.24.0

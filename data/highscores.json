@@ -1,0 +1,58 @@
+[
+    {
+        "username": "SpeedDemon",
+        "score": 18500,
+        "vehicle": "Bugatti",
+        "distance": "3.8 km",
+        "date": "2026-01-10"
+    },
+    {
+        "username": "ApexRacer",
+        "score": 14200,
+        "vehicle": "Ferrari",
+        "distance": "3.1 km",
+        "date": "2026-01-11"
+    },
+    {
+        "username": "TurboGhost",
+        "score": 11800,
+        "vehicle": "Bike",
+        "distance": "2.6 km",
+        "date": "2026-01-12"
+    },
+    {
+        "username": "DriftKing",
+        "score": 8900,
+        "vehicle": "Normal Sports Car",
+        "distance": "2.0 km",
+        "date": "2026-01-13"
+    },
+    {
+        "username": "RoadTitan",
+        "score": 6400,
+        "vehicle": "Truck",
+        "distance": "1.5 km",
+        "date": "2026-01-14"
+    },
+    {
+        "username": "Karan",
+        "score": 2242,
+        "vehicle": "Normal Sports Car",
+        "distance": "7.09 km",
+        "date": "2026-11-14"
+    },
+    {
+        "username": "Karan",
+        "score": 1765,
+        "vehicle": "Normal Sports Car",
+        "distance": "5.60 km",
+        "date": "2026-11-14"
+    },
+    {
+        "username": "BHUMIT",
+        "score": 1134,
+        "vehicle": "Heavy Hauler Truck",
+        "distance": "3.22 km",
+        "date": "2026-11-14"
+    }
+]
